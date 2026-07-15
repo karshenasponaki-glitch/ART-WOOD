@@ -1,0 +1,290 @@
+حتماً. این نسخه اصلاح‌شده پرامپت با نام درست پونکی آرت وود / Pounaki Art Wood است:
+
+Build a complete premium e-commerce website from scratch using Next.js 15, React, TypeScript and Tailwind CSS.
+
+Brand Name:
+Persian:
+پونکی آرت وود
+
+English:
+Pounaki Art Wood
+
+Website Language:
+Persian (RTL)
+
+Font:
+Use Vazirmatn font.
+The typography should feel similar to modern Persian e-commerce websites like Technolife.
+
+Design Style:
+Create a professional online store inspired by Technolife UX/UI, but with a unique identity for a luxury handmade wood and epoxy resin brand.
+
+Do not copy Technolife.
+Use the same level of professionalism, clean layout, product cards, navigation and shopping experience.
+
+Brand Identity:
+Handmade wooden products, natural wood, epoxy resin art, custom designs.
+
+Main slogan:
+
+خلاقیت بی‌پایان با چوب و رزین
+
+تخیل شما را به واقعیت تبدیل می‌کند
+
+Colors:
+
+Primary:
+#1976D2
+
+Background:
+#F8F9FB
+
+Cards:
+White
+
+Wood Accent:
+#8B5E3C
+
+Gold Accent:
+#C89B3C
+
+Text:
+#1F2937
+
+
+Header:
+
+Create a sticky modern header with:
+
+- Pounaki Art Wood logo
+- Search bar
+- Wishlist ❤️
+- Shopping cart 🛒
+- User account
+- Product categories menu
+
+Top announcement bar:
+
+🌿 کاملاً دست‌ساز
+🚚 ارسال به سراسر ایران
+✨ سفارش اختصاصی
+
+
+Homepage:
+
+Create a premium hero section with large product images.
+
+Main text:
+
+پونکی آرت وود
+
+خلاقیت بی‌پایان با چوب و رزین
+
+تخیل شما را به واقعیت تبدیل می‌کند
+
+Buttons:
+
+مشاهده محصولات
+
+سفارش اختصاصی
+
+
+Product Categories:
+
+Create beautiful category cards:
+
+🪵 زیرسیگاری رستیک
+
+🕰 ساعت دیواری چوب و رزین
+
+🕰 ساعت رومیزی چوب و رزین
+
+🍽 سینی سرو
+
+📱 هولدر موبایل
+
+📱 استند موبایل
+
+📦 صندوقچه آنتیک چوبی
+
+♟ تخته نرد دست‌ساز
+
+♟ شطرنج چوبی
+
+✨ محصولات سفارشی
+
+
+Product Cards:
+
+Each product card should include:
+
+- Product image
+- Product title
+- Price
+- Rating stars
+- Wishlist button
+- Quick view
+- Add to cart button
+- Smooth hover animation
+
+
+Sample prices:
+
+زیرسیگاری رستیک:
+490,000 تومان
+
+هولدر موبایل:
+420,000 تومان
+
+سینی سرو:
+890,000 تومان
+
+ساعت چوب و رزین:
+990,000 تومان
+
+تخته نرد:
+990,000 تومان
+
+Custom products:
+استعلام قیمت
+
+
+Homepage Sections:
+
+- جدیدترین محصولات
+- محبوب‌ترین محصولات
+- پرفروش‌ترین محصولات
+- محصولات دست‌ساز ویژه
+
+
+Workshop Section:
+
+Title:
+
+از دل کارگاه
+
+Create a gallery section for:
+
+- Workshop photos
+- Making process videos
+- Wood cutting
+- Resin pouring
+- Final product
+
+
+Custom Project Section:
+
+Title:
+
+از ایده تا خلق اثر
+
+Show steps:
+
+ایده مشتری
+
+طراحی
+
+انتخاب چوب
+
+ساخت دست‌ساز
+
+محصول نهایی
+
+
+Custom Order Banner:
+
+Text:
+
+با سفارش‌های چوبی خود، ما را به چالش بکشید
+
+ایده از شما، ساختن از ما
+
+Button:
+
+ثبت سفارش اختصاصی
+
+
+Customer Reviews:
+
+Create:
+
+- Star rating
+- Comments
+- Like button
+- Customer photo upload
+- Verified customer badge
+
+
+About Us:
+
+Use this text:
+
+پونکی آرت وود بر پایه عشق به چوب، هنر دست و خلق محصولاتی ماندگار متولد شده است.
+
+ما باور داریم هر قطعه چوب داستانی در دل خود دارد و با طراحی خلاقانه و اجرای دقیق می‌توان آن را به اثری زیبا و کاربردی تبدیل کرد.
+
+تمام محصولات با دقت، حوصله و توجه به جزئیات ساخته می‌شوند تا زیبایی طبیعت را به فضای زندگی شما بیاورند.
+
+
+Wood Care Section:
+
+Create cards:
+
+- Avoid water
+- Avoid direct sunlight
+- Clean with soft cloth
+- Use wood oil
+- Protect from strong impacts
+
+
+Contact:
+
+Phone:
+09352564020
+
+Instagram:
+@pounakiartwood
+
+Email:
+Karshenasponaki@gmail.com
+
+
+Footer:
+
+Include:
+
+- About Us
+- Contact
+- FAQ
+- Wood Care Guide
+- Instagram
+- Email
+
+
+Technical Requirements:
+
+- Next.js 15
+- TypeScript
+- Tailwind CSS
+- Responsive design
+- Mobile first
+- SEO optimized
+- Fast loading
+- Clean code
+- Modern animations
+- Production ready
+
+
+Important:
+
+Keep the design clean, premium and professional.
+
+The website should feel like a combination of:
+Modern e-commerce + Luxury handmade wood gallery.
+
+The final result should look like a professional brand website for:
+
+پونکی آرت وود
+Pounaki Art Wood
+
+این نسخه آماده است برای قرار دادن در v0 / Cursor / GitHub Copilot.
